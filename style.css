@@ -1,0 +1,52 @@
+/* Dispensation's web pages: the game's own colours, fonts and card. No scripts, nothing loaded from another site. */
+@font-face { font-family: "Lilita One"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/lilita-one-latin.woff2) format("woff2"); }
+@font-face { font-family: Nunito; font-style: normal; font-weight: 200 1000; font-display: swap; src: url(fonts/nunito-latin-wght.woff2) format("woff2"); }
+:root {
+  --sky: #8ED8FF; --ink: #16306B; --card: #FFFFFF; --line: #D7E6FF;
+  --blue: #2F7BFF; --blue-dk: #1E54C4; --gold: #FFC21A; --muted: #5C6E99;
+  --display: "Lilita One", "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+  --body: Nunito, "Trebuchet MS", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--sky); color: var(--ink); font-family: var(--body); font-weight: 700; font-size: 17px; line-height: 1.55; }
+main { width: 100%; max-width: 680px; margin: 0 auto; padding: 28px 16px 40px; }
+a { color: var(--blue-dk); font-weight: 900; }
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.top .home { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 22px; color: var(--ink); text-decoration: none; letter-spacing: 0.02em; }
+.top .home img { width: 44px; height: 44px; border-radius: 11px; border: 2px solid var(--ink); display: block; }
+.top nav { display: flex; gap: 14px; font-size: 15px; }
+
+.card { background: var(--card); border: 4px solid var(--ink); border-radius: 24px; padding: 22px 20px 20px; box-shadow: 0 8px 0 var(--ink); }
+.card + .card { margin-top: 26px; }
+h1 { font-family: var(--display); font-weight: 400; font-size: clamp(32px, 9vw, 46px); line-height: 1; margin: 0 0 6px; color: var(--blue); letter-spacing: 0.01em; }
+h2 { font-family: var(--display); font-weight: 400; font-size: 22px; line-height: 1.15; margin: 26px 0 6px; color: var(--ink); letter-spacing: 0.01em; }
+p, ul { margin: 0 0 10px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 4px; }
+.sub { color: var(--muted); font-size: 15px; margin: 0; }
+
+/* the front page */
+.hero { text-align: center; }
+.hero .logo { width: min(100%, 460px); height: auto; display: block; margin: 0 auto 4px; }
+.hero .icon { width: 148px; height: 148px; border-radius: 33px; border: 4px solid var(--ink); box-shadow: 0 6px 0 var(--ink); display: block; margin: 0 auto 18px; }
+.hero .pitch { font-size: 19px; font-weight: 800; margin: 8px 0 16px; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0 0 18px; padding: 0; list-style: none; }
+.facts li { margin: 0; background: #E6F0FF; border: 2px solid var(--ink); border-radius: 14px; padding: 10px 4px 8px; font-size: 13px; font-weight: 900; color: var(--muted); }
+.facts b { display: block; font-family: var(--display); font-weight: 400; font-size: 28px; line-height: 1; color: var(--ink); }
+.stores { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.btn { display: inline-block; font-family: var(--display); font-size: 20px; letter-spacing: 0.02em; color: #5A3300; background: var(--gold); border: 3px solid var(--ink); border-radius: 16px; padding: 10px 22px; box-shadow: 0 5px 0 var(--ink); text-decoration: none; }
+.btn.soon { background: #E6F0FF; color: var(--muted); }
+.shots { display: flex; gap: 12px; margin: 30px -16px 0; padding: 0 16px 10px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+.shots img { flex: 0 0 auto; width: 46%; max-width: 240px; height: auto; border: 4px solid var(--ink); border-radius: 20px; box-shadow: 0 6px 0 var(--ink); scroll-snap-align: center; display: block; }
+@media (max-width: 420px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+
+/* a blank for the seller to fill in before the page is published */
+.blank { background: #FFE07A; color: #5A3300; border: 2px dashed #5A3300; border-radius: 6px; padding: 0 6px; font-weight: 900; white-space: nowrap; }
+
+footer { margin-top: 26px; text-align: center; font-size: 14px; color: var(--ink); }
+footer a { margin: 0 8px; }
+footer p { margin: 8px 0 0; }
